@@ -48,7 +48,7 @@ Me apasiona el punto donde se cruzan el **desarrollo web**, el **diseño UI/UX**
 
 ## ✦ Proyecto Destacado
 
-### 🏠 [Inmoviral](https://github.com/LuisaLeyva/Inmoviral) — Plataforma Inmobiliaria *(Proyecto Universitario)*
+### [Inmoviral](https://github.com/LuisaLeyva/Inmoviral) — Plataforma Inmobiliaria *(Proyecto Universitario)*
 Aplicación de consulta y publicación de propiedades en venta y renta en Chihuahua con enfoque en **experiencia de usuario e interfaz personalizada**, mapa interactivo, sistema de favoritos y base de datos relacional en MySQL.
 
 ---
