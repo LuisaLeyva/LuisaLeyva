@@ -18,10 +18,10 @@ Diseño y construyo experiencias digitales claras, funcionales y pensadas para l
 
 Me apasiona el punto donde se cruzan el **desarrollo web**, el **diseño UI/UX** y el **marketing digital**: crear productos que no solo funcionen bien técnicamente, sino que se sientan intuitivos, comuniquen con intención y generen una gran experiencia para quien los usa.
 
-- 🎨 **Diseño UI/UX & Experiencia de Usuario:** wireframes, prototipado interactivo, guías de estilo y pruebas de usabilidad centradas en el usuario.
-- 💻 **Desarrollo Web & Software:** interfaces responsive, maquetación semántica, programación orientada a objetos y bases de datos.
-- 🚀 **Marketing & Producto Digital:** CMO en **Viral Studio**, conectando creatividad, identidad visual y estrategia digital.
-- 🏢 **Experiencia corporativa:** estadías profesionales en **Safran** (Service Desk), donde además desarrollé y desplegué soluciones web internas con IIS.
+- **Diseño UI/UX & Experiencia de Usuario:** wireframes, prototipado interactivo, guías de estilo y pruebas de usabilidad centradas en el usuario.
+- **Desarrollo Web & Software:** interfaces responsive, maquetación semántica, programación orientada a objetos y bases de datos.
+- **Marketing & Producto Digital:** CMO en **Viral Studio**, conectando creatividad, identidad visual y estrategia digital.
+- **Experiencia corporativa:** estadías profesionales en **Safran** (Service Desk), donde además desarrollé y desplegué soluciones web internas con IIS.
 
 ---
 
