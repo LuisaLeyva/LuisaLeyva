@@ -103,7 +103,12 @@ Wireframes, prototipo interactivo y pruebas de usabilidad con usuarios reales pa
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=figma,html,css,java,cs,dotnet,mysql,git,github,vscode&perline=10" alt="Stack" />
+<img src="https://skillicons.dev/icons?i=figma,html,css,js,java,cs,dotnet,mysql,vscode,visualstudio,git,github,windows,md&perline=7" alt="Stack" />
+
+<br /><br />
+
+`Figma` · `Wireframes` · `Prototipado` · `Pruebas de usabilidad` · `Diseño Responsive` · `Accesibilidad`  
+`HTML5` · `CSS3` · `JavaScript` · `Java (POO)` · `C# (.NET)` · `MySQL` · `IIS` · `Git & GitHub` · `Service Desk`
 
 </div>
 
